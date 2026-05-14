@@ -1,0 +1,57 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ---------- Virtual environments ----------
+backend/env/
+backend/venv/
+backend/.venv/
+env/
+venv/
+.venv/
+
+# ---------- Secrets ----------
+.env
+backend/.env
+*.key
+*.pem
+credentials.json
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---------- Run artifacts ----------
+# Predictions JSON outputs (regenerable via scripts/eval_trec.py)
+predictions_*.json
+backend/predictions_*.json
+
+# Streamlit cache
+.streamlit/
+
+# Coverage / test artifacts
+.coverage
+.pytest_cache/
+htmlcov/
+
+# ---------- Project-specific ----------
+# Logs from agent runs
+*.log
+
+# Eval cache (regenerable; 878 archivos hace lento el git add inicial)
+backend/cache/
+
+# Pyenv
+.python-version
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
